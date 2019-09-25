@@ -10,3 +10,5 @@ sudo apt-get update && sudo apt-get -y upgrade
 wget https://raw.githubusercontent.com/frappe/bench/master/playbooks/install.py
 python install.py --production --user frappe
 ```
+
+https://discuss.erpnext.com/t/fresh-install-erpnext-on-ubuntu-16-04-4-lts-failed/36181/28
