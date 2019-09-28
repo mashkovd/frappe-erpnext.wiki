@@ -1,0 +1,26 @@
+# Welcome to the frappe-erpnext wiki!
+
+### Создание исполняемого файла
+
+* https://forum.ubuntu.ru/index.php?topic=77841.0
+
+
+1. touch script.sh
+2. sudo chmod +x script.sh
+3. gedit script.sh
+
+
+### В файл прописываем команды
+```
+1. sudo apt-get update
+2. sudo apt-get install python-dev python-setuptools python-mysqldb python-pip
+3. sudo apt-get update && sudo apt-get -y upgrade
+4. wget https://raw.githubusercontent.com/frappe/bench/master/playbooks/install.py
+5. python install.py --production --user frappe
+```
+
+# Запускаем скрипт
+./script.sh
+
+При установке на все вопросы отвечаем Yes,
+устанавливаем пароли администратора и пароль для MySQL 
