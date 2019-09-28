@@ -12,9 +12,9 @@
 
 ### В файл прописываем команды
 ```
-1. sudo apt-get update
-2. sudo apt-get install python-dev python-setuptools python-mysqldb python-pip
-3. sudo apt-get update && sudo apt-get -y upgrade
+1. sudo apt-get update -y
+2. sudo apt-get install python-dev python-setuptools python-mysqldb python-pip -y
+3. sudo apt-get update && sudo apt-get -y upgrade -y
 4. wget https://raw.githubusercontent.com/frappe/bench/master/playbooks/install.py
 5. python install.py --production --user frappe
 ```
