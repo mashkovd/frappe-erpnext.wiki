@@ -24,3 +24,5 @@
 
 При установке на все вопросы отвечаем Yes,
 устанавливаем пароли администратора и пароль для MySQL 
+
+ссылки - https://github.com/frappe/frappe/wiki/The-Hitchhiker%27s-Guide-to-Installing-Frappe-on-Linux
