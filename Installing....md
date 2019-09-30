@@ -26,3 +26,6 @@
 устанавливаем пароли администратора и пароль для MySQL 
 
 ссылки - https://github.com/frappe/frappe/wiki/The-Hitchhiker%27s-Guide-to-Installing-Frappe-on-Linux
+
+## Проблема с установкой libssl
+https://discuss.erpnext.com/t/ubuntu-16-04-installation-error/52295/18
