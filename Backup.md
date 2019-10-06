@@ -1,5 +1,7 @@
 ### Backup data
 
+gunzip file.gz
+
 bench --site site1.local --force restore /home/frappe/back.sql
 
 
