@@ -22,8 +22,6 @@ sudo python3 install.py --production --user frappe --mysql-root-password frappe 
 # Запускаем скрипт
 ./script.sh
 
-При установке на все вопросы отвечаем Yes,
-устанавливаем пароли администратора и пароль для MySQL 
 
 ссылки - https://github.com/frappe/frappe/wiki/The-Hitchhiker%27s-Guide-to-Installing-Frappe-on-Linux
 https://discuss.erpnext.com/t/how-to-install-erpnext-version-12-on-ubuntu-18-04/51246/32
