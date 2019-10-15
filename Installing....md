@@ -12,11 +12,11 @@
 
 ### В файл прописываем команды
 ```
-1. sudo apt-get update -y
-2. sudo apt-get install python-dev python-setuptools python-mysqldb python-pip -y
-3. sudo apt-get update && sudo apt-get -y upgrade -y
-4. wget https://raw.githubusercontent.com/frappe/bench/master/playbooks/install.py
-5. python install.py --production --user frappe
+sudo apt-get update -y
+sudo apt-get install python-dev python-setuptools python-mysqldb python-pip -y
+sudo apt-get update && sudo apt-get -y upgrade -y
+wget https://raw.githubusercontent.com/frappe/bench/master/playbooks/install.py
+sudo python install.py --production --user frappe --mysql-root-password mysqlpa55w00rd --admin-password adminpa55w00rd
 ```
 
 # Запускаем скрипт
