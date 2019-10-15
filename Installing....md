@@ -14,11 +14,9 @@
 ```
 sudo apt-get update && sudo apt-get upgrade -y
 sudo apt-get install python3-setuptools python3-minimal redis-server build-essential -y
+sudo usermod -aG sudo frappe
 wget https://raw.githubusercontent.com/frappe/bench/master/playbooks/install.py
-sudo python install.py --production --user frappe 
---mariadb-root-username frappe
---mysql-root-password frappe
---admin-password frappe
+sudo python3 install.py --production --user frappe --mysql-root-password frappe --admin-password frappe
 ```
 
 # Запускаем скрипт
@@ -28,6 +26,7 @@ sudo python install.py --production --user frappe
 устанавливаем пароли администратора и пароль для MySQL 
 
 ссылки - https://github.com/frappe/frappe/wiki/The-Hitchhiker%27s-Guide-to-Installing-Frappe-on-Linux
+https://discuss.erpnext.com/t/how-to-install-erpnext-version-12-on-ubuntu-18-04/51246/32
 
 ## Проблема с установкой libssl
 https://discuss.erpnext.com/t/ubuntu-16-04-installation-error/52295/18'
