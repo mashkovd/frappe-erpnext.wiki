@@ -30,3 +30,5 @@ https://discuss.erpnext.com/t/how-to-install-erpnext-version-12-on-ubuntu-18-04/
 https://discuss.erpnext.com/t/ubuntu-16-04-installation-error/52295/18'
 
 https://speedysense.com/install-erpnext-on-ubuntu-18-04-server/
+
+https://computingforgeeks.com/how-to-install-erpnext-erp-system-on-ubuntu/
