@@ -22,4 +22,4 @@ yc compute snapshot list
 https://oauth.yandex.ru/authorize?response_type=token&client_id=1a6990aa636648e9b2ef855fa7bec2fb
 
 Получение IAM-токен
-curl -d "{\"yandexPassportOauthToken\":\"oauth-token\"}" "https://iam.api.cloud.yandex.net/iam/v1/tokens"
+curl -d "{\"yandexPassportOauthToken\":\"OAuth-token\"}" "https://iam.api.cloud.yandex.net/iam/v1/tokens"
