@@ -1,0 +1,1 @@
+https://discuss.erpnext.com/t/instructions-on-how-to-debug-in-pycharm-verified-with-latest-pycharm-pro/46928
